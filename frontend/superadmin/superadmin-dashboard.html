@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Super Admin Dashboard | ONEGOV</title>
+
+    <link rel="stylesheet" href="../assets/css/superadmin-dashboard.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <div class="logo">
+
+                <img src="../assets/images/logo.png">
+
+                <h2>ONEGOV</h2>
+
+                <p>Super Admin</p>
+
+            </div>
+
+            <ul>
+
+                <li class="active">
+
+                    <a href="superadmin-dashboard.html">
+
+                        <i class="fa-solid fa-house"></i> Dashboard
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="manage-admins.html">
+
+                        <i class="fa-solid fa-user-shield"></i> Manage Admins
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="manage-departments.html">
+
+                        <i class="fa-solid fa-building"></i> Departments
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="system-reports.html">
+
+                        <i class="fa-solid fa-chart-column"></i> Reports
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="system-settings.html">
+
+                        <i class="fa-solid fa-gear"></i> Settings
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#" id="logout">
+
+                        <i class="fa-solid fa-right-from-bracket"></i> Logout
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main -->
+
+        <div class="main">
+
+            <!-- Topbar -->
+
+            <div class="topbar">
+
+                <div>
+
+                    <h2>Welcome Super Admin</h2>
+
+                    <p>ONEGOV Portal Management System</p>
+
+                </div>
+
+                <div class="profile">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                </div>
+
+            </div>
+
+            <!-- Cards -->
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <h3>Total Citizens</h3>
+
+                    <h1 id="citizens">0</h1>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                    <h3>Total Admins</h3>
+
+                    <h1 id="admins">0</h1>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    <h3>Applications</h3>
+
+                    <h1 id="applications">0</h1>
+
+                </div>
+
+                <div class="card">
+
+                    <i class="fa-solid fa-building"></i>
+
+                    <h3>Departments</h3>
+
+                    <h1 id="departments">4</h1>
+
+                </div>
+
+            </div>
+
+            <!-- Recent Activities -->
+
+            <div class="section">
+
+                <h2>Recent Activities</h2>
+
+                <table>
+
+                    <tr>
+
+                        <th>Date</th>
+
+                        <th>Activity</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                    <tr>
+
+                        <td colspan="3">
+
+                            No Activities Available
+
+                        </td>
+
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <!-- Quick Actions -->
+
+            <div class="section">
+
+                <h2>Quick Actions</h2>
+
+                <button onclick="location.href='manage-admins.html'">
+
+                Manage Admins
+
+            </button>
+
+                <button onclick="location.href='manage-departments.html'">
+
+                Departments
+
+            </button>
+
+                <button onclick="location.href='system-reports.html'">
+
+                Reports
+
+            </button>
+
+                <button onclick="location.href='system-settings.html'">
+
+                Settings
+
+            </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../assets/js/superadmin-dashboard.js"></script>
+
+</body>
+
+</html>

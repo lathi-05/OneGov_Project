@@ -1,0 +1,182 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #eef3fb;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+    display: flex;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #0b3d91;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.sidebar h2 {
+    color: #fff;
+    text-align: center;
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .2);
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.sidebar ul li {
+    margin: 5px 15px;
+}
+
+.sidebar ul li a {
+    display: block;
+    text-decoration: none;
+    color: #fff;
+    padding: 12px;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.sidebar ul li a i {
+    width: 25px;
+}
+
+.sidebar ul li a:hover,
+.sidebar .active a {
+    background: #fff;
+    color: #0b3d91;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+.main {
+    margin-left: 240px;
+    width: 100%;
+    padding: 30px;
+}
+
+
+/* =========================
+   TOPBAR
+========================= */
+
+.topbar {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .1);
+}
+
+.topbar h2 {
+    color: #0b3d91;
+    margin-bottom: 8px;
+}
+
+.topbar p {
+    color: #666;
+}
+
+
+/* =========================
+   SERVICE CARDS
+========================= */
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .1);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card i {
+    font-size: 45px;
+    color: #0b3d91;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #0b3d91;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.card a {
+    display: inline-block;
+    text-decoration: none;
+    background: #0b3d91;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.card a:hover {
+    background: #072b68;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1100px) {
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:768px) {
+    .sidebar {
+        display: none;
+    }
+    .main {
+        margin-left: 0;
+    }
+    .services {
+        grid-template-columns: 1fr;
+    }
+}

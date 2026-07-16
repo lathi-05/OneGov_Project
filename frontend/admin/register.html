@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Registration | ONEGOV Portal</title>
+
+    <link rel="stylesheet" href="../assets/css/admin-register.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= LEFT PANEL ================= -->
+
+        <section class="left-panel">
+
+            <div class="overlay">
+
+                <img src="../assets/images/logo.png" class="logo">
+
+                <h1>ONE<span>GOV</span></h1>
+
+                <h2>PORTAL</h2>
+
+                <p>
+                    Digital Government Service
+                    <br> Management System
+                </p>
+
+                <div class="secure">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <p>Secure • Reliable • Transparent</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= RIGHT PANEL ================= -->
+
+        <section class="right-panel">
+
+            <div class="register-box">
+
+                <div class="header">
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-user-plus"></i>
+
+                    </div>
+
+                    <h2>Admin Registration</h2>
+
+                    <p>Create your admin account to access the ONEGOV Portal</p>
+
+                </div>
+
+                <form id="registerForm">
+
+                    <!-- FULL NAME -->
+
+                    <div class="form-group full">
+
+                        <label>Full Name</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-regular fa-user"></i>
+
+                            <input type="text" id="fullname" placeholder="Enter full name" required>
+
+                        </div>
+
+                    </div>
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label>Official Email</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input type="email" id="email" placeholder="admin@onegov.gov" required>
+
+                        </div>
+
+                    </div>
+
+                    <!-- EMPLOYEE ID -->
+
+                    <div class="form-group">
+
+                        <label>Employee ID</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-regular fa-id-card"></i>
+
+                            <input type="text" id="empid" placeholder="Enter employee ID" required>
+
+                        </div>
+
+                    </div>
+
+                    <!-- DEPARTMENT -->
+
+                    <div class="form-group">
+
+                        <label>Department</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-building-columns"></i>
+
+                            <select id="department">
+
+                                <option value="">
+                                    Select Department
+                                </option>
+
+                                <option>
+                                    Revenue
+                                </option>
+
+                                <option>
+                                    Transport
+                                </option>
+
+                                <option>
+                                    Health
+                                </option>
+
+                                <option>
+                                    Education
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Mobile Number</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input type="tel" id="mobile" placeholder="Enter mobile number" required>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Password</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input type="password" id="password" placeholder="Create password" required>
+
+                            <i class="fa-solid fa-eye eye" id="eye1">
+                            </i>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Confirm Password</label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+
+                            <i class="fa-solid fa-eye eye" id="eye2">
+                            </i>
+
+                        </div>
+
+                    </div>
+
+
+                    <button type="submit">
+
+                        <i class="fa-solid fa-user-plus"></i>
+
+                        Register Account
+
+                    </button>
+
+                </form>
+
+                <div class="divider">
+
+                    <span>OR</span>
+
+                </div>
+
+                <p class="login-text">
+
+                    Already have an account?
+
+                    <a href="login.html">
+
+                        Login Here
+
+                    </a>
+
+                </p>
+
+                <a href="../index.html" class="back">
+
+                    <i class="fa-solid fa-arrow-left"></i> Back to Home
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="../assets/js/admin-register.js"></script>
+
+</body>
+
+</html>

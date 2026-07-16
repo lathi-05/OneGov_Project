@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Passport Application | ONEGOV</title>
+
+    <link rel="stylesheet" href="../assets/css/service-form.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <h2>ONEGOV</h2>
+
+            <ul>
+
+                <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+                <li class="active"><a href="apply-service.html"><i class="fa-solid fa-file-circle-plus"></i> Apply Service</a></li>
+
+                <li><a href="my-applications.html"><i class="fa-solid fa-folder-open"></i> My Applications</a></li>
+
+                <li><a href="track-status.html"><i class="fa-solid fa-location-dot"></i> Track Status</a></li>
+
+                <li><a href="profile.html"><i class="fa-solid fa-user"></i> My Profile</a></li>
+
+                <li><a href="notifications.html"><i class="fa-solid fa-bell"></i> Notifications</a></li>
+
+                <li><a href="feedback.html"><i class="fa-solid fa-star"></i> Feedback</a></li>
+
+                <li><a href="help.html"><i class="fa-solid fa-circle-question"></i> Help</a></li>
+
+                <li><a href="#" id="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main -->
+
+        <div class="main">
+
+            <div class="header">
+
+                <h2>Passport Application Form</h2>
+
+                <p>Please enter all the required details carefully.</p>
+
+            </div>
+
+            <form id="serviceForm">
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Applicant Full Name</label>
+
+                        <input type="text" required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Date of Birth</label>
+
+                        <input type="date" required>
+
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Gender</label>
+
+                        <select required>
+
+                        <option value="">Select</option>
+
+                        <option>Male</option>
+
+                        <option>Female</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Nationality</label>
+
+                        <input type="text" value="Indian" readonly>
+
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Place of Birth</label>
+
+                        <input type="text" required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Occupation</label>
+
+                        <input type="text">
+
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Aadhaar Number</label>
+
+                        <input type="text" maxlength="12" required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>PAN Number</label>
+
+                        <input type="text">
+
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Mobile Number</label>
+
+                        <input type="tel" required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Email Address</label>
+
+                        <input type="email" required>
+
+                    </div>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Permanent Address</label>
+
+                    <textarea rows="4" required></textarea>
+
+                </div>
+
+                <h3>Upload Required Documents</h3>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Aadhaar Card</label>
+
+                        <input type="file" required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Birth Certificate</label>
+
+                        <input type="file" required>
+
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Address Proof</label>
+
+                        <input type="file" required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Passport Size Photo</label>
+
+                        <input type="file" required>
+
+                    </div>
+
+                </div>
+
+                <div class="declaration">
+
+                    <input type="checkbox" required>
+
+                    <label>
+
+                    I hereby declare that the information provided is true and correct.
+
+                </label>
+
+                </div>
+
+                <div class="button-group">
+
+                    <button type="reset" class="reset">
+
+                    Reset
+
+                </button>
+
+                    <button type="submit" class="submit">
+
+                    Submit Application
+
+                </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="../assets/js/service-form.js"></script>
+
+</body>
+
+</html>

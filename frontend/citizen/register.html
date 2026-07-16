@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Registration | ONEGOV Portal</title>
+
+    <link rel="stylesheet" href="../assets/css/register.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LEFT PANEL -->
+
+        <div class="left-panel">
+
+            <div class="overlay"></div>
+
+            <div class="content">
+
+
+
+                <h1>ONEGOV Portal</h1>
+
+                <h3>Create Your Citizen Account</h3>
+
+                <p>
+                    Register once and access all Government Services securely.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+
+        <div class="right-panel">
+
+            <div class="register-card">
+
+                <a href="login.html" class="back">
+                ← Back to Login
+            </a>
+
+                <h2>Create Account</h2>
+
+                <form id="registerForm">
+
+                    <div class="input-box">
+                        <label>Full Name</label>
+                        <input type="text" id="name" placeholder="Enter Full Name">
+                    </div>
+
+                    <div class="input-box">
+                        <label>Email Address</label>
+                        <input type="email" id="email" placeholder="Enter Email">
+                    </div>
+
+                    <div class="input-box">
+                        <label>Mobile Number</label>
+                        <input type="tel" id="mobile" placeholder="Enter Mobile Number">
+                    </div>
+
+                    <div class="input-box">
+                        <label>Aadhaar Number</label>
+                        <input type="text" id="aadhaar" placeholder="12 Digit Aadhaar Number">
+                    </div>
+
+                    <div class="input-box">
+                        <label>Password</label>
+
+                        <div class="password">
+
+                            <input type="password" id="password" placeholder="Create Password">
+
+                            <i class="fa-solid fa-eye" onclick="togglePassword()" id="eye1"></i>
+
+                        </div>
+
+                    </div>
+
+                    <div class="input-box">
+                        <label>Confirm Password</label>
+
+                        <div class="password">
+
+                            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+                            <i class="fa-solid fa-eye" onclick="toggleConfirmPassword()" id="eye2"></i>
+
+                        </div>
+
+                    </div>
+
+                    <p id="message"></p>
+
+                    <button type="submit">
+                    Register
+                </button>
+
+                </form>
+
+                <div class="login-link">
+                    Already have an account?
+                    <a href="login.html">Login Here</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../assets/js/register.js"></script>
+
+</body>
+
+</html>

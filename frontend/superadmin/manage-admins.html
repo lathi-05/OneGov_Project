@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Admins | ONEGOV</title>
+
+    <link rel="stylesheet" href="../assets/css/manage-admins.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <div class="logo">
+
+                <img src="../assets/images/logo.png">
+
+                <h2>ONEGOV</h2>
+
+                <p>Super Admin</p>
+
+            </div>
+
+            <ul>
+
+                <li>
+
+                    <a href="superadmin-dashboard.html">
+
+                        <i class="fa-solid fa-house"></i> Dashboard
+
+                    </a>
+
+                </li>
+
+                <li class="active">
+
+                    <a href="#">
+
+                        <i class="fa-solid fa-user-shield"></i> Manage Admins
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="manage-departments.html">
+
+                        <i class="fa-solid fa-building"></i> Departments
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="system-reports.html">
+
+                        <i class="fa-solid fa-chart-column"></i> Reports
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="system-settings.html">
+
+                        <i class="fa-solid fa-gear"></i> Settings
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#" id="logout">
+
+                        <i class="fa-solid fa-right-from-bracket"></i> Logout
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main -->
+
+        <div class="main">
+
+            <div class="topbar">
+
+                <h2>Manage Admins</h2>
+
+                <button id="addAdmin">
+
+                Add New Admin
+
+            </button>
+
+            </div>
+
+            <div class="table-box">
+
+                <table>
+
+                    <tr>
+
+                        <th>Admin ID</th>
+
+                        <th>Name</th>
+
+                        <th>Department</th>
+
+                        <th>Email</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                    <tr>
+
+                        <td colspan="6">
+
+                            No Admin Records Available
+
+                        </td>
+
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../assets/js/manage-admins.js"></script>
+
+</body>
+
+</html>

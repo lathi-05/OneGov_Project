@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>System Settings | ONEGOV</title>
+
+    <link rel="stylesheet" href="../assets/css/system-settings.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <div class="logo">
+
+                <img src="../assets/images/logo.png">
+
+                <h2>ONEGOV</h2>
+
+                <p>Super Admin</p>
+
+            </div>
+
+            <ul>
+
+                <li>
+
+                    <a href="superadmin-dashboard.html">
+
+                        <i class="fa-solid fa-house"></i> Dashboard
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="manage-admins.html">
+
+                        <i class="fa-solid fa-user-shield"></i> Manage Admins
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="manage-departments.html">
+
+                        <i class="fa-solid fa-building"></i> Departments
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="system-reports.html">
+
+                        <i class="fa-solid fa-chart-column"></i> Reports
+
+                    </a>
+
+                </li>
+
+                <li class="active">
+
+                    <a href="#">
+
+                        <i class="fa-solid fa-gear"></i> Settings
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#" id="logout">
+
+                        <i class="fa-solid fa-right-from-bracket"></i> Logout
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main -->
+
+        <div class="main">
+
+            <div class="topbar">
+
+                <h2>System Settings</h2>
+
+            </div>
+
+            <div class="settings-box">
+
+                <label>System Name</label>
+
+                <input type="text" value="ONEGOV Portal">
+
+                <label>Notification</label>
+
+                <select>
+
+                <option>Enable</option>
+
+                <option>Disable</option>
+
+            </select>
+
+                <label>Database Backup</label>
+
+                <button id="backup">
+
+                Backup Database
+
+            </button>
+
+                <label>Reset System</label>
+
+                <button id="reset">
+
+                Reset System
+
+            </button>
+
+                <button id="save">
+
+                Save Settings
+
+            </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../assets/js/system-settings.js"></script>
+
+</body>
+
+</html>

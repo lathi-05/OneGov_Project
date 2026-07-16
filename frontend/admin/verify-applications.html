@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verify Applications | ONEGOV</title>
+
+    <link rel="stylesheet" href="../assets/css/verify-applications.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <div class="logo">
+
+                <img src="../assets/images/logo.png">
+
+                <h2>ONEGOV</h2>
+
+            </div>
+
+            <ul>
+
+                <li><a href="admin-dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+                <li><a href="view-citizens.html"><i class="fa-solid fa-users"></i> View Citizens</a></li>
+
+                <li><a href="view-applications.html"><i class="fa-solid fa-folder-open"></i> View Applications</a></li>
+
+                <li class="active"><a href="#"><i class="fa-solid fa-circle-check"></i> Verify Applications</a></li>
+
+                <li><a href="update-application-status.html"><i class="fa-solid fa-pen"></i> Update Status</a></li>
+
+                <li><a href="admin-reports.html"><i class="fa-solid fa-chart-column"></i> Reports</a></li>
+
+                <li><a href="#" id="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main -->
+
+        <div class="main">
+
+            <div class="topbar">
+
+                <h2>Verify Applications</h2>
+
+            </div>
+
+            <div class="table-box">
+
+                <table>
+
+                    <tr>
+
+                        <th>Application ID</th>
+
+                        <th>Citizen Name</th>
+
+                        <th>Service</th>
+
+                        <th>Status</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                    <tr>
+
+                        <td colspan="5">
+
+                            No Applications Available
+
+                        </td>
+
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <div class="action-box">
+
+                <button class="pending">
+
+                Pending
+
+            </button>
+
+                <button class="verify">
+
+                Under Verification
+
+            </button>
+
+                <button class="approve">
+
+                Approve
+
+            </button>
+
+                <button class="reject">
+
+                Reject
+
+            </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../assets/js/verify-applications.js"></script>
+
+</body>
+
+</html>

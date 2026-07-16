@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Reports | ONEGOV</title>
+
+    <link rel="stylesheet" href="../assets/css/admin-reports.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <div class="sidebar">
+
+            <div class="logo">
+
+                <img src="../assets/images/logo.png">
+
+                <h2>ONEGOV</h2>
+
+            </div>
+
+            <ul>
+
+                <li>
+
+                    <a href="admin-dashboard.html">
+
+                        <i class="fa-solid fa-house"></i> Dashboard
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="view-citizens.html">
+
+                        <i class="fa-solid fa-users"></i> View Citizens
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="view-applications.html">
+
+                        <i class="fa-solid fa-folder-open"></i> View Applications
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="verify-applications.html">
+
+                        <i class="fa-solid fa-circle-check"></i> Verify Applications
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="update-application-status.html">
+
+                        <i class="fa-solid fa-pen"></i> Update Status
+
+                    </a>
+
+                </li>
+
+                <li class="active">
+
+                    <a href="#">
+
+                        <i class="fa-solid fa-chart-column"></i> Reports
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#" id="logout">
+
+                        <i class="fa-solid fa-right-from-bracket"></i> Logout
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- Main -->
+
+        <div class="main">
+
+            <div class="topbar">
+
+                <h2>Admin Reports</h2>
+
+            </div>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <h3>Total Citizens</h3>
+
+                    <h1>0</h1>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Total Applications</h3>
+
+                    <h1>0</h1>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Approved</h3>
+
+                    <h1>0</h1>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Rejected</h3>
+
+                    <h1>0</h1>
+
+                </div>
+
+            </div>
+
+            <div class="report-box">
+
+                <h3>Monthly Report</h3>
+
+                <table>
+
+                    <tr>
+
+                        <th>Month</th>
+
+                        <th>Applications</th>
+
+                        <th>Approved</th>
+
+                        <th>Rejected</th>
+
+                    </tr>
+
+                    <tr>
+
+                        <td colspan="4">
+
+                            No Report Available
+
+                        </td>
+
+                    </tr>
+
+                </table>
+
+                <button id="download">
+
+                Download Report
+
+            </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../assets/js/admin-reports.js"></script>
+
+</body>
+
+</html>

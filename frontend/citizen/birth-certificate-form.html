@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birth Certificate Application | ONEGOV</title>
+
+    <link rel="stylesheet" href="../assets/css/birth-certificate-form.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="sidebar">
+
+            <h2>ONEGOV</h2>
+
+            <ul>
+
+                <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+                <li class="active"><a href="apply-service.html"><i class="fa-solid fa-file-circle-plus"></i> Apply Service</a></li>
+
+                <li><a href="my-applications.html"><i class="fa-solid fa-folder-open"></i> My Applications</a></li>
+
+                <li><a href="track-status.html"><i class="fa-solid fa-location-dot"></i> Track Status</a></li>
+
+                <li><a href="profile.html"><i class="fa-solid fa-user"></i> My Profile</a></li>
+
+                <li><a href="#" id="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="main">
+
+            <div class="header">
+
+                <h2>Birth Certificate Application Form</h2>
+
+                <p>Fill all the required details correctly.</p>
+
+            </div>
+
+            <form id="birthForm">
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Applicant Name</label>
+
+                        <input type="text" id="name" required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Date of Birth</label>
+
+                        <input type="date" id="dob" required>
+
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Gender</label>
+
+                        <select id="gender">
+
+                        <option value="">Select</option>
+
+                        <option>Male</option>
+
+                        <option>Female</option>
+
+                        <option>Other</option>
+
+                    </select>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Place of Birth</label>
+
+                        <input type="text" id="birthPlace" required>
+
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Father Name</label>
+
+                        <input type="text" id="father" required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Mother Name</label>
+
+                        <input type="text" id="mother" required>
+
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Hospital Name</label>
+
+                        <input type="text" id="hospital">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>District</label>
+
+                        <input type="text" id="district" required>
+
+                    </div>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Address</label>
+
+                    <textarea id="address" rows="4"></textarea>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Mobile Number</label>
+
+                        <input type="tel" id="mobile" required>
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Email</label>
+
+                        <input type="email" id="email" required>
+
+                    </div>
+
+                </div>
+
+                <h3>Upload Documents</h3>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Hospital Birth Report</label>
+
+                        <input type="file">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Parent Aadhaar</label>
+
+                        <input type="file">
+
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-box">
+
+                        <label>Address Proof</label>
+
+                        <input type="file">
+
+                    </div>
+
+                    <div class="input-box">
+
+                        <label>Passport Size Photo</label>
+
+                        <input type="file">
+
+                    </div>
+
+                </div>
+
+                <button type="submit">
+
+                Submit Application
+
+            </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="../assets/js/birth-certificate-form.js"></script>
+
+</body>
+
+</html>
